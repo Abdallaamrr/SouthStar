@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Northstar — career and life board</title>
+<meta name="description" content="A single-page board for applications, people, projects, skills and what needs you next.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Cpath d='M32 12l4.6 15.4L52 32l-15.4 4.6L32 52l-4.6-15.4L12 32l15.4-4.6z' fill='%236ee7b7'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="side">
+    <div class="brand">
+      <span class="mark">&#10022;</span>
+      <div>
+        <strong>Northstar</strong>
+        <small id="ownerLine">career and life board</small>
+      </div>
+    </div>
+    <nav id="nav" aria-label="Sections"></nav>
+    <div class="side-foot">
+      <p class="tiny" id="dataLine">data.js</p>
+      <button class="btn btn-ghost" id="quickSave" type="button">Download data.js</button>
+    </div>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <div>
+        <h1 id="viewTitle">Now</h1>
+        <p class="sub" id="viewSub"></p>
+      </div>
+      <div class="topbar-right">
+        <input id="search" type="search" placeholder="Search everything" aria-label="Search">
+      </div>
+    </header>
+    <div id="banner" class="banner" hidden></div>
+    <div id="view"></div>
+    <footer class="foot">
+      Everything here comes from <code>data.js</code>. Edit that file and reload, or edit in the page and download the file again.
+    </footer>
+  </main>
+</div>
+<div id="overlay" class="overlay" hidden></div>
+<div id="toast" class="toast" hidden></div>
+<script src="data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
